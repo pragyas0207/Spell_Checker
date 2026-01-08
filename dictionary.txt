@@ -1,0 +1,10 @@
+cat
+apple
+car
+Banana
+Project
+hello
+world
+dog
+spell
+checker
